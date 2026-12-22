@@ -1,0 +1,13 @@
+.DS_Store
+**/.work/
+*.blend[0-9]*
+*.blend@
+__pycache__/
+*.py[cod]
+.venv/
+*.mp4
+/Bike/
+/Motion/Frames/
+.env
+Motion/Cover.png
+/Offline/
